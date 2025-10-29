@@ -1,0 +1,6 @@
+{
+  "Name": "UIPath_training",
+  "ProjectType": "Process",
+  "Description": "UiPath",
+  "MainFile": "Main.xaml"
+}
